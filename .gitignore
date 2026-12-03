@@ -40,3 +40,8 @@ testem.log
 # System files
 .DS_Store
 Thumbs.db
+
+
+# Local database and Python cache
+*.sqlite3
+__pycache__/
